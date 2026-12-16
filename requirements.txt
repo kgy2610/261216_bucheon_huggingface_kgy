@@ -1,0 +1,7 @@
+torch
+transformers<5
+diffusers
+pillow
+gradio
+accelerate
+sentencepiece

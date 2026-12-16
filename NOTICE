@@ -1,0 +1,6 @@
+This Stability AI Model is licensed under the Stability AI Community License, Copyright © Stability AI Ltd. All Rights Reserved.
+Model: stabilityai/sd-turbo (https://huggingface.co/stabilityai/sd-turbo) — used unmodified.
+License: https://huggingface.co/stabilityai/sd-turbo/blob/main/LICENSE.md
+
+Helsinki-NLP/opus-mt-ko-en — Apache License 2.0
+SamLowe/roberta-base-go_emotions — MIT License (trained on google-research-datasets/go_emotions, Apache License 2.0)
